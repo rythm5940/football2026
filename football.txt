@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Football 2026 - News, Live Scores & World Cup Updates</title>
+
+<meta name="description" content="Latest football news, World Cup 2026 updates, match schedules, team analysis and live score coverage.">
+
+<meta name="keywords" content="World Cup 2026, Football News, FIFA 2026, Live Scores">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Football 2026</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="news.html">News</a>
+<a href="schedule.html">Schedule</a>
+<a href="teams.html">Teams</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>World Cup 2026 Coverage</h2>
+<p>Latest News, Match Schedules and Team Updates.</p>
+</section>
+
+<section class="latest-news">
+
+<h2>Latest Articles</h2>
+
+<article>
+<h3>World Cup 2026 Schedule Released</h3>
+<p>Complete fixtures and dates for the tournament.</p>
+</article>
+
+<article>
+<h3>Top Teams to Watch</h3>
+<p>Analysis of major contenders.</p>
+</article>
+
+</section>
+
+<footer>
+<p>© 2026 Football2026</p>
+</footer>
+
+</body>
+</html
